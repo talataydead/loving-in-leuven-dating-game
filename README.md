@@ -4,5 +4,5 @@ This is a multiple choice point-and-click dating simulator designed, planned, an
 ## Project Overview
 ### Graphics
 Multiple programs and resources were utilized for the game graphics:
-1. Backgrounds were taken from free resource pictures online and edited and filtered through Canva Pro.
-2. Sprites were generated from open resource website picrew (makowka). 
+1. Backgrounds were taken from pictures found online and edited and filtered through [Canva Pro](https://www.canva.com/pro/).
+2. Sprites were generated from open resource website [picrew - makowka] (https://picrew.me/en). 
