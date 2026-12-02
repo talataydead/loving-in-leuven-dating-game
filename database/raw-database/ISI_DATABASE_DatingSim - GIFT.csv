@@ -1,0 +1,13 @@
+Gift_ID,Name,Type,Affection_Points
+G01,Flowers,Trinket,3
+G02,Pangea Mug,Trinket,1
+G03,Book,Trinket,2
+G04,Chocolates,Food,3
+G06,Coffee,Drink,3
+G07,Sandwich,Food,2
+G08,Beer,Drink,1
+G09,Letter,Craft Project,3
+G10,Knitted Item,Craft Project,2
+G11,Frituur,Food,1
+G12,Drawing,Craft Project,1
+G13,Bubble Tea,Drink,2

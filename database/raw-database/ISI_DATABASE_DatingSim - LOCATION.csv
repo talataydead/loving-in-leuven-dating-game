@@ -1,0 +1,11 @@
+Location_ID,Name,Date_Idea,Affection_Points
+L01,University Library,DI02,1
+L02,Pangaea,DI04,0
+L03,Alma,DI03,0
+L04,Arenberg Castle,DI01,1
+L06,University Hall,DI04,1
+L07,Sint Donatus,DI01,0
+L08,Grote Markt,DI05,0
+L09,Oude Markt,DI05,1
+L10,Dorm Room,DI02,0
+L11,Restaurant,DI03,1
