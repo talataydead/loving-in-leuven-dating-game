@@ -3,12 +3,13 @@ This is a point-and-click dating simulator designed, planned, and crafted by Jac
 
 ## Project Overview
 ### Game Mechanics
-Users pick from 2 characters and, depending on preferences, get to encounter characters from the 24 in the dataset. There are some decisions that can amount to "affection points" based on the character preferences. This means that if the user chooses something that a potential date likes, they become more likely to end up as a match depending on the attached affection points of the decision (1-3 points).
+Users pick from 2 characters and, depending on preferences, get to encounter characters from the 24 in the dataset. There are some decisions that can amount to "affection points" or **APs** based on the character preferences. This means that if the user chooses something that a potential date likes, they become more likely to end up as a match depending on the attached affection points of the decision (1-3 points).
 ### Graphics
 Multiple programs and resources were utilized for the game graphics:
 1. Backgrounds were taken from pictures found online and edited and filtered through [Canva Pro](https://www.canva.com/pro/).
-2. Sprites were generated from open resource website [picrew - makowka](https://picrew.me/en).
+2. Sprites were generated from the open resource website [picrew - makowka](https://picrew.me/en).
 ### Dataset
 The group conceptualized the data, but generative AI was used to help properly and fairly randomize attributes of each character, distribute affection points attached to gifts, and distribute data in join tables to avoid human error in creating biased outcomes. 
 ### ERD
+
 
