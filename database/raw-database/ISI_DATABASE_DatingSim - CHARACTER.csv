@@ -1,0 +1,27 @@
+Character_ID,Character_Type,Name,Gender,Age ,Origin,Faculty,Course,Political_Affiliation,Proximity,Religion
+CH01,Playable,Katherina,Female,28,Belgium,Social Sciences,Anthropology,Liberal,,Catholic
+CH02,Playable,Zain,Male,26,Abu Dhabi,Engineering,Material Engineering,Socialist,,Muslim
+CH03,NPC,Peter,Male,27,Belgium,Social Sciences,Psychology,Conservative,1,Protestant
+CH04,NPC,Jonathan,Male,28,Germany,Engineering,Electrical Engineering,Independent,11,Atheist
+CH05,NPC,Pia,Female,25,Philippines,Social Sciences,Anthropology,Conservative,12,Catholic
+CH06,NPC,Andy,Male,30,Vietnam,Engineering,Data Science,Non-Political,7,Agnostic
+CH07,NPC,Topher,Male,33,US,Social Sciences,Political Science,Conservative,3,Christian
+CH08,NPC,Eda,Female,23,Turkey,Engineering,Biotechnology,Socialist,6,Agnostic
+CH09,NPC,Wangzhi,Female,27,China,Engineering,Machine Learning,Non-Political,15,Atheist
+CH10,NPC,Kojo,Male,28,Ethiopia,Engineering,Mechanical Engineering,Non-Political,1,Agnostic
+CH11,NPC,Mohamed,Male,21,Egypt,Engineering,Electrical Engineering,Conservative,5,Muslim
+CH12,NPC,Timothee,Male,29,France,Social Sciences,Sociology,Liberal,2,Atheist
+CH13,NPC,Mateo,Male,22,Brazil,Engineering,Civil Engineering,Independent,8,Catholic
+CH14,NPC,Arjun,Male,24,India,Engineering,Software Engineering,Socialist,4,Hindu
+CH15,NPC,Kenji,Male,21,Japan,Social Sciences,Economics,Non-Political,12,Buddhist
+CH16,NPC,Liam,Male,23,Canada,Social Sciences,Political Science,Conservative,3,Protestant
+CH17,NPC,Omar,Male,20,Morocco,Social Sciences,International Relations,Liberal,9,Muslim
+CH18,NPC,Sofia,Female,27,Spain,Engineering,Aerospace Engineering,Independent,1,Agnostic
+CH19,NPC,Minji,Female,30,South Korea,Engineering,Chemical Engineering,Socialist,14,Christian
+CH20,NPC,Amara,Female,28,Nigeria,Social Sciences,Anthropology,Liberal,4,Muslim
+CH21,NPC,Elena,Female,26,Italy,Social Sciences,Psychology,Conservative,7,Catholic
+CH22,NPC,Maya,Female,21,Mexico,Engineering,Data Science,Independent,2,Agnostic
+CH23,NPC,Zara,Female,23,Sweden,Engineering,Biotechnology,Liberal,11,Atheist
+CH24,NPC,Noor,Female,22,Netherlands,Social Sciences,Sociology,Socialist,3,Protestant
+CH25,NPC,Chloe,Female,24,UK,Social Sciences,Economics,Independent,6,Christian
+CH26,NPC,Sari,Female,20,Indonesia,Social Sciences,International Relations,Non-Political,13,Buddhist
