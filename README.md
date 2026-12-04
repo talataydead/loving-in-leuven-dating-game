@@ -13,3 +13,8 @@ The group conceptualized the data, but generative AI was used to help properly a
 ### ERD
 
 
+### Generative AI Use
+Generative AI was used for the following aspects of our project:
+1. Auto-populating and revising our data (character details, affection points, and join tables) to ensure that possibilities are as even as possible and avoid human error that might cause bias/lean to certain endings.
+2. Determining how many affection points would amount to our "good ending" and "bad ending" by hypothetically running through our structured game flow to avoid human error.
+3. Canva Pro and its editing features (watercolor filter editor) were used for all visuals that were not sprites. Sprites were used through a free avatar generator online [picrew - makowka](https://picrew.me/en).
