@@ -13,7 +13,7 @@ The group conceptualized the data, but generative AI was used to help properly a
 
 To cross-check frequency distribution among the character date choices, we conducted a few dynamic and aggregate queries and saved these in this [ipnyb notebook](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/queries/loving_in_leuven_CHECKING.ipynb)
 ### ERD
-<img width="392" height="486" alt="ERD_LovinginLeuven drawio" src="https://github.com/user-attachments/assets/3b3994fd-f207-492e-bd48-06641fbd83d8" />
+<img width="392" height="486" alt="LovinginLeuven_ERD drawio" src="https://github.com/user-attachments/assets/0a563642-0baf-4e23-8fc9-36d4a23f2395" />
 
 Our ERD consists of 4 main tables -- characters, locations, date ideas, and gifts along with 2 join tables, available_for and character_preferences. 
 ### Generative AI Use
@@ -28,7 +28,7 @@ Generative AI was used for the following aspects of our project:
 Ren'Py
 1. On Ren'Py, we adjusted the graphic user interface to fit into our chosen background.
 2. Since our game has 2 possible playable characters, we found sample code in a Ren'Py forum and applied this to our game.
-<img width="1300" height="673" alt="WhatsApp Image 2026-12-06 at 18 14 06" src="https://github.com/user-attachments/assets/bdf88d03-2b47-4205-963a-7db5a5d6097b" />
+<img width="1100" height="473" alt="WhatsApp Image 2026-12-06 at 18 14 06" src="https://github.com/user-attachments/assets/bdf88d03-2b47-4205-963a-7db5a5d6097b" />
 
 SQL
 
