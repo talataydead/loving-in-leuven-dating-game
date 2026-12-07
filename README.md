@@ -28,7 +28,7 @@ Generative AI was used for the following aspects of our project:
 Ren'Py
 1. On Ren'Py, we adjusted the graphic user interface to fit into our chosen background.
 2. Since our game has 2 possible playable characters, we found sample code in a Ren'Py forum and applied this to our game.
-<img width="1600" height="973" alt="WhatsApp Image 2026-12-06 at 18 14 06" src="https://github.com/user-attachments/assets/bdf88d03-2b47-4205-963a-7db5a5d6097b" />
+<img width="1300" height="673" alt="WhatsApp Image 2026-12-06 at 18 14 06" src="https://github.com/user-attachments/assets/bdf88d03-2b47-4205-963a-7db5a5d6097b" />
 
 SQL
 
