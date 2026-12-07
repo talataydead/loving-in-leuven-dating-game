@@ -11,7 +11,7 @@ Multiple programs and resources were utilized for the game graphics:
 ### Dataset
 The group conceptualized the data, but generative AI was used to help properly and fairly randomize attributes of each character, distribute affection points attached to gifts, and distribute data in join tables to avoid human error in creating biased outcomes. 
 
-To cross-check frequency distribution among the character date choices, we conducted a few dynamic and aggregate queries and saved these in this [ipnyb notebook] (https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/queries/loving_in_leuven_CHECKING.ipynb)
+To cross-check frequency distribution among the character date choices, we conducted a few dynamic and aggregate queries and saved these in this [ipnyb notebook](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/queries/loving_in_leuven_CHECKING.ipynb)
 ### ERD
 
 
