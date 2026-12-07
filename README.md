@@ -1,4 +1,3 @@
-<img width="592" height="686" alt="ERD_LovinginLeuven drawio" src="https://github.com/user-attachments/assets/75869759-f14d-406c-8bc0-7ceb7bccf162" />
 # Loving in Leuven: An Interactive Dating Simulator
 This is a point-and-click dating simulator designed, planned, and crafted by Jacinta R. Atayde and Meret Meister as a project component of the Information Structures and Implications class in the KU Leuven Digital Humanities Advanced Master's program.
 
@@ -14,7 +13,7 @@ The group conceptualized the data, but generative AI was used to help properly a
 
 To cross-check frequency distribution among the character date choices, we conducted a few dynamic and aggregate queries and saved these in this [ipnyb notebook](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/queries/loving_in_leuven_CHECKING.ipynb)
 ### ERD
-<img width="592" height="686" alt="ERD_LovinginLeuven drawio" src="https://github.com/user-attachments/assets/3b3994fd-f207-492e-bd48-06641fbd83d8" />
+<img width="392" height="486" alt="ERD_LovinginLeuven drawio" src="https://github.com/user-attachments/assets/3b3994fd-f207-492e-bd48-06641fbd83d8" />
 
 Our ERD consists of 4 main tables -- characters, locations, date ideas, and gifts along with 2 join tables, available_for and character_preferences. 
 ### Generative AI Use
