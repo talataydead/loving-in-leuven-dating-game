@@ -2,6 +2,8 @@
 This is a point-and-click dating simulator designed, planned, and crafted by Jacinta R. Atayde and Meret Meister as a project component of the Information Structures and Implications class in the KU Leuven Digital Humanities Advanced Master's program.
 
 ## Project Overview
+### Important Links
+<ul> [Frequency Checker](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/queries/loving_in_leuven_CHECKING.ipynb): This is a notebook used to check the frequency distribution of our database to see if our game points and options were fair for all NPCs and other variables</ul>
 ### Game Mechanics
 Users pick from 2 characters and, depending on preferences, get to encounter characters from the 24 in the dataset. There are some decisions that can amount to "affection points" or **APs** based on the character preferences. This means that if the user chooses something that a potential date likes, they become more likely to end up as a match depending on the attached affection points of the decision (1-3 points).
 ### Graphics
