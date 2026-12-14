@@ -1,0 +1,150 @@
+{
+    "female_matches": [
+        {
+            "character_id": 5,
+            "name": "Pia",
+            "gender": "Female",
+            "age": 25
+        },
+        {
+            "character_id": 8,
+            "name": "Eda",
+            "gender": "Female",
+            "age": 23
+        },
+        {
+            "character_id": 9,
+            "name": "Wangzhi",
+            "gender": "Female",
+            "age": 27
+        },
+        {
+            "character_id": 18,
+            "name": "Sofia",
+            "gender": "Female",
+            "age": 27
+        },
+        {
+            "character_id": 19,
+            "name": "Minji",
+            "gender": "Female",
+            "age": 30
+        },
+        {
+            "character_id": 20,
+            "name": "Amara",
+            "gender": "Female",
+            "age": 28
+        },
+        {
+            "character_id": 21,
+            "name": "Elena",
+            "gender": "Female",
+            "age": 26
+        },
+        {
+            "character_id": 22,
+            "name": "Maya",
+            "gender": "Female",
+            "age": 21
+        },
+        {
+            "character_id": 23,
+            "name": "Zara",
+            "gender": "Female",
+            "age": 23
+        },
+        {
+            "character_id": 24,
+            "name": "Noor",
+            "gender": "Female",
+            "age": 22
+        },
+        {
+            "character_id": 25,
+            "name": "Chloe",
+            "gender": "Female",
+            "age": 24
+        },
+        {
+            "character_id": 26,
+            "name": "Sari",
+            "gender": "Female",
+            "age": 20
+        }
+    ],
+    "male_matches": [
+        {
+            "character_id": 3,
+            "name": "Peter",
+            "gender": "Male",
+            "age": 27
+        },
+        {
+            "character_id": 4,
+            "name": "Jonathan",
+            "gender": "Male",
+            "age": 28
+        },
+        {
+            "character_id": 6,
+            "name": "Andy",
+            "gender": "Male",
+            "age": 30
+        },
+        {
+            "character_id": 7,
+            "name": "Topher",
+            "gender": "Male",
+            "age": 33
+        },
+        {
+            "character_id": 10,
+            "name": "Kojo",
+            "gender": "Male",
+            "age": 28
+        },
+        {
+            "character_id": 11,
+            "name": "Mohamed",
+            "gender": "Male",
+            "age": 21
+        },
+        {
+            "character_id": 12,
+            "name": "Timothee",
+            "gender": "Male",
+            "age": 29
+        },
+        {
+            "character_id": 13,
+            "name": "Mateo",
+            "gender": "Male",
+            "age": 22
+        },
+        {
+            "character_id": 14,
+            "name": "Arjun",
+            "gender": "Male",
+            "age": 24
+        },
+        {
+            "character_id": 15,
+            "name": "Kenji",
+            "gender": "Male",
+            "age": 21
+        },
+        {
+            "character_id": 16,
+            "name": "Liam",
+            "gender": "Male",
+            "age": 23
+        },
+        {
+            "character_id": 17,
+            "name": "Omar",
+            "gender": "Male",
+            "age": 20
+        }
+    ]
+}

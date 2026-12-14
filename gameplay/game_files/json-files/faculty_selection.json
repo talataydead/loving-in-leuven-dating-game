@@ -1,0 +1,247 @@
+{
+    "female_20_23_social_sciences": [
+        {
+            "character_id": 24,
+            "name": "Noor",
+            "gender": "Female",
+            "age": 22,
+            "faculty": "Social Sciences",
+            "course": "Sociology",
+            "origin": "Netherlands"
+        },
+        {
+            "character_id": 26,
+            "name": "Sari",
+            "gender": "Female",
+            "age": 20,
+            "faculty": "Social Sciences",
+            "course": "International Relations",
+            "origin": "Indonesia"
+        }
+    ],
+    "female_20_23_engineering": [
+        {
+            "character_id": 8,
+            "name": "Eda",
+            "gender": "Female",
+            "age": 23,
+            "faculty": "Engineering",
+            "course": "Biotechnology",
+            "origin": "Turkey"
+        },
+        {
+            "character_id": 22,
+            "name": "Maya",
+            "gender": "Female",
+            "age": 21,
+            "faculty": "Engineering",
+            "course": "Data Science",
+            "origin": "Mexico"
+        },
+        {
+            "character_id": 23,
+            "name": "Zara",
+            "gender": "Female",
+            "age": 23,
+            "faculty": "Engineering",
+            "course": "Biotechnology",
+            "origin": "Sweden"
+        }
+    ],
+    "female_24_26_social_sciences": [
+        {
+            "character_id": 5,
+            "name": "Pia",
+            "gender": "Female",
+            "age": 25,
+            "faculty": "Social Sciences",
+            "course": "Anthropology",
+            "origin": "Philippines"
+        },
+        {
+            "character_id": 21,
+            "name": "Elena",
+            "gender": "Female",
+            "age": 26,
+            "faculty": "Social Sciences",
+            "course": "Psychology",
+            "origin": "Italy"
+        },
+        {
+            "character_id": 25,
+            "name": "Chloe",
+            "gender": "Female",
+            "age": 24,
+            "faculty": "Social Sciences",
+            "course": "Economics",
+            "origin": "UK"
+        }
+    ],
+    "female_24_26_engineering": [],
+    "female_27_29_social_sciences": [
+        {
+            "character_id": 20,
+            "name": "Amara",
+            "gender": "Female",
+            "age": 28,
+            "faculty": "Social Sciences",
+            "course": "Anthropology",
+            "origin": "Nigeria"
+        }
+    ],
+    "female_27_29_engineering": [
+        {
+            "character_id": 9,
+            "name": "Wangzhi",
+            "gender": "Female",
+            "age": 27,
+            "faculty": "Engineering",
+            "course": "Machine Learning",
+            "origin": "China"
+        },
+        {
+            "character_id": 18,
+            "name": "Sofia",
+            "gender": "Female",
+            "age": 27,
+            "faculty": "Engineering",
+            "course": "Aerospace Engineering",
+            "origin": "Spain"
+        }
+    ],
+    "female_30_33_social_sciences": [],
+    "female_30_33_engineering": [
+        {
+            "character_id": 19,
+            "name": "Minji",
+            "gender": "Female",
+            "age": 30,
+            "faculty": "Engineering",
+            "course": "Chemical Engineering",
+            "origin": "South Korea"
+        }
+    ],
+    "male_20_23_social_sciences": [
+        {
+            "character_id": 15,
+            "name": "Kenji",
+            "gender": "Male",
+            "age": 21,
+            "faculty": "Social Sciences",
+            "course": "Economics",
+            "origin": "Japan"
+        },
+        {
+            "character_id": 16,
+            "name": "Liam",
+            "gender": "Male",
+            "age": 23,
+            "faculty": "Social Sciences",
+            "course": "Political Science",
+            "origin": "Canada"
+        },
+        {
+            "character_id": 17,
+            "name": "Omar",
+            "gender": "Male",
+            "age": 20,
+            "faculty": "Social Sciences",
+            "course": "International Relations",
+            "origin": "Morocco"
+        }
+    ],
+    "male_20_23_engineering": [
+        {
+            "character_id": 11,
+            "name": "Mohamed",
+            "gender": "Male",
+            "age": 21,
+            "faculty": "Engineering",
+            "course": "Electrical Engineering",
+            "origin": "Egypt"
+        },
+        {
+            "character_id": 13,
+            "name": "Mateo",
+            "gender": "Male",
+            "age": 22,
+            "faculty": "Engineering",
+            "course": "Civil Engineering",
+            "origin": "Brazil"
+        }
+    ],
+    "male_24_26_social_sciences": [],
+    "male_24_26_engineering": [
+        {
+            "character_id": 14,
+            "name": "Arjun",
+            "gender": "Male",
+            "age": 24,
+            "faculty": "Engineering",
+            "course": "Software Engineering",
+            "origin": "India"
+        }
+    ],
+    "male_27_29_social_sciences": [
+        {
+            "character_id": 3,
+            "name": "Peter",
+            "gender": "Male",
+            "age": 27,
+            "faculty": "Social Sciences",
+            "course": "Psychology",
+            "origin": "Belgium"
+        },
+        {
+            "character_id": 12,
+            "name": "Timothee",
+            "gender": "Male",
+            "age": 29,
+            "faculty": "Social Sciences",
+            "course": "Sociology",
+            "origin": "France"
+        }
+    ],
+    "male_27_29_engineering": [
+        {
+            "character_id": 4,
+            "name": "Jonathan",
+            "gender": "Male",
+            "age": 28,
+            "faculty": "Engineering",
+            "course": "Electrical Engineering",
+            "origin": "Germany"
+        },
+        {
+            "character_id": 10,
+            "name": "Kojo",
+            "gender": "Male",
+            "age": 28,
+            "faculty": "Engineering",
+            "course": "Mechanical Engineering",
+            "origin": "Ethiopia"
+        }
+    ],
+    "male_30_33_social_sciences": [
+        {
+            "character_id": 7,
+            "name": "Topher",
+            "gender": "Male",
+            "age": 33,
+            "faculty": "Social Sciences",
+            "course": "Political Science",
+            "origin": "US"
+        }
+    ],
+    "male_30_33_engineering": [
+        {
+            "character_id": 6,
+            "name": "Andy",
+            "gender": "Male",
+            "age": 30,
+            "faculty": "Engineering",
+            "course": "Data Science",
+            "origin": "Vietnam"
+        }
+    ]
+}

@@ -1,0 +1,676 @@
+{
+    "location_matches": [
+        {
+            "character_id": 3,
+            "char_name": "Peter",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 5,
+            "char_name": "Pia",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 11,
+            "char_name": "Mohamed",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 12,
+            "char_name": "Timothee",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 15,
+            "char_name": "Kenji",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 16,
+            "char_name": "Liam",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 19,
+            "char_name": "Minji",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 21,
+            "char_name": "Elena",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 23,
+            "char_name": "Zara",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 26,
+            "char_name": "Sari",
+            "location_id": 3,
+            "loc_name": "Alma",
+            "location_AP": 0
+        },
+        {
+            "character_id": 3,
+            "char_name": "Peter",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 4,
+            "char_name": "Jonathan",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 5,
+            "char_name": "Pia",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 6,
+            "char_name": "Andy",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 12,
+            "char_name": "Timothee",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 14,
+            "char_name": "Arjun",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 17,
+            "char_name": "Omar",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 19,
+            "char_name": "Minji",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 22,
+            "char_name": "Maya",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 25,
+            "char_name": "Chloe",
+            "location_id": 4,
+            "loc_name": "Arenberg Castle",
+            "location_AP": 1
+        },
+        {
+            "character_id": 7,
+            "char_name": "Topher",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 8,
+            "char_name": "Eda",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 9,
+            "char_name": "Wangzhi",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 10,
+            "char_name": "Kojo",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 13,
+            "char_name": "Mateo",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 15,
+            "char_name": "Kenji",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 17,
+            "char_name": "Omar",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 20,
+            "char_name": "Amara",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 23,
+            "char_name": "Zara",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 26,
+            "char_name": "Sari",
+            "location_id": 9,
+            "loc_name": "Dorm Room",
+            "location_AP": 0
+        },
+        {
+            "character_id": 4,
+            "char_name": "Jonathan",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 6,
+            "char_name": "Andy",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 10,
+            "char_name": "Kojo",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 13,
+            "char_name": "Mateo",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 16,
+            "char_name": "Liam",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 18,
+            "char_name": "Sofia",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 21,
+            "char_name": "Elena",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 22,
+            "char_name": "Maya",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 24,
+            "char_name": "Noor",
+            "location_id": 7,
+            "loc_name": "Grote Markt",
+            "location_AP": 0
+        },
+        {
+            "character_id": 4,
+            "char_name": "Jonathan",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 6,
+            "char_name": "Andy",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 10,
+            "char_name": "Kojo",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 13,
+            "char_name": "Mateo",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 16,
+            "char_name": "Liam",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 18,
+            "char_name": "Sofia",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 21,
+            "char_name": "Elena",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 22,
+            "char_name": "Maya",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 24,
+            "char_name": "Noor",
+            "location_id": 8,
+            "loc_name": "Oude Markt",
+            "location_AP": 1
+        },
+        {
+            "character_id": 7,
+            "char_name": "Topher",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 8,
+            "char_name": "Eda",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 9,
+            "char_name": "Wangzhi",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 11,
+            "char_name": "Mohamed",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 14,
+            "char_name": "Arjun",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 18,
+            "char_name": "Sofia",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 20,
+            "char_name": "Amara",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 24,
+            "char_name": "Noor",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 25,
+            "char_name": "Chloe",
+            "location_id": 2,
+            "loc_name": "Pangaea",
+            "location_AP": 0
+        },
+        {
+            "character_id": 3,
+            "char_name": "Peter",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 5,
+            "char_name": "Pia",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 11,
+            "char_name": "Mohamed",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 12,
+            "char_name": "Timothee",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 15,
+            "char_name": "Kenji",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 16,
+            "char_name": "Liam",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 19,
+            "char_name": "Minji",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 21,
+            "char_name": "Elena",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 23,
+            "char_name": "Zara",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 26,
+            "char_name": "Sari",
+            "location_id": 10,
+            "loc_name": "Restaurant",
+            "location_AP": 1
+        },
+        {
+            "character_id": 3,
+            "char_name": "Peter",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 4,
+            "char_name": "Jonathan",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 5,
+            "char_name": "Pia",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 6,
+            "char_name": "Andy",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 12,
+            "char_name": "Timothee",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 14,
+            "char_name": "Arjun",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 17,
+            "char_name": "Omar",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 19,
+            "char_name": "Minji",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 22,
+            "char_name": "Maya",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 25,
+            "char_name": "Chloe",
+            "location_id": 6,
+            "loc_name": "Sint Donatus",
+            "location_AP": 0
+        },
+        {
+            "character_id": 7,
+            "char_name": "Topher",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 8,
+            "char_name": "Eda",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 9,
+            "char_name": "Wangzhi",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 11,
+            "char_name": "Mohamed",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 14,
+            "char_name": "Arjun",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 18,
+            "char_name": "Sofia",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 20,
+            "char_name": "Amara",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 24,
+            "char_name": "Noor",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 25,
+            "char_name": "Chloe",
+            "location_id": 5,
+            "loc_name": "University Hall",
+            "location_AP": 1
+        },
+        {
+            "character_id": 7,
+            "char_name": "Topher",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 8,
+            "char_name": "Eda",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 9,
+            "char_name": "Wangzhi",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 10,
+            "char_name": "Kojo",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 13,
+            "char_name": "Mateo",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 15,
+            "char_name": "Kenji",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 17,
+            "char_name": "Omar",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 20,
+            "char_name": "Amara",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 23,
+            "char_name": "Zara",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        },
+        {
+            "character_id": 26,
+            "char_name": "Sari",
+            "location_id": 1,
+            "loc_name": "University Library",
+            "location_AP": 1
+        }
+    ]
+}

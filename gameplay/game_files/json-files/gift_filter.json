@@ -1,0 +1,466 @@
+{
+    "gift_matches": [
+        {
+            "char_name": "Amara",
+            "gift_type": "Food",
+            "gift_id": 4,
+            "gift_name": "Chocolates",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Amara",
+            "gift_type": "Trinket",
+            "gift_id": 3,
+            "gift_name": "Book",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Amara",
+            "gift_type": "Craft Project",
+            "gift_id": 8,
+            "gift_name": "Letter",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Andy",
+            "gift_type": "Craft Project",
+            "gift_id": 9,
+            "gift_name": "Knitted Item",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Andy",
+            "gift_type": "Trinket",
+            "gift_id": 3,
+            "gift_name": "Book",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Andy",
+            "gift_type": "Craft Project",
+            "gift_id": 11,
+            "gift_name": "Drawing",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Arjun",
+            "gift_type": "Craft Project",
+            "gift_id": 9,
+            "gift_name": "Knitted Item",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Arjun",
+            "gift_type": "Trinket",
+            "gift_id": 3,
+            "gift_name": "Book",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Arjun",
+            "gift_type": "Craft Project",
+            "gift_id": 8,
+            "gift_name": "Letter",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Chloe",
+            "gift_type": "Food",
+            "gift_id": 6,
+            "gift_name": "Sandwich",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Chloe",
+            "gift_type": "Food",
+            "gift_id": 10,
+            "gift_name": "Frituur",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Chloe",
+            "gift_type": "Craft Project",
+            "gift_id": 11,
+            "gift_name": "Drawing",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Eda",
+            "gift_type": "Food",
+            "gift_id": 4,
+            "gift_name": "Chocolates",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Eda",
+            "gift_type": "Trinket",
+            "gift_id": 3,
+            "gift_name": "Book",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Eda",
+            "gift_type": "Drink",
+            "gift_id": 12,
+            "gift_name": "Bubble Tea",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Elena",
+            "gift_type": "Food",
+            "gift_id": 6,
+            "gift_name": "Sandwich",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Elena",
+            "gift_type": "Drink",
+            "gift_id": 7,
+            "gift_name": "Beer",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Elena",
+            "gift_type": "Drink",
+            "gift_id": 12,
+            "gift_name": "Bubble Tea",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Jonathan",
+            "gift_type": "Food",
+            "gift_id": 4,
+            "gift_name": "Chocolates",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Jonathan",
+            "gift_type": "Drink",
+            "gift_id": 12,
+            "gift_name": "Bubble Tea",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Kenji",
+            "gift_type": "Trinket",
+            "gift_id": 1,
+            "gift_name": "Flowers",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Kenji",
+            "gift_type": "Drink",
+            "gift_id": 7,
+            "gift_name": "Beer",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Kenji",
+            "gift_type": "Drink",
+            "gift_id": 12,
+            "gift_name": "Bubble Tea",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Kojo",
+            "gift_type": "Craft Project",
+            "gift_id": 9,
+            "gift_name": "Knitted Item",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Kojo",
+            "gift_type": "Craft Project",
+            "gift_id": 11,
+            "gift_name": "Drawing",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Liam",
+            "gift_type": "Food",
+            "gift_id": 4,
+            "gift_name": "Chocolates",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Liam",
+            "gift_type": "Food",
+            "gift_id": 10,
+            "gift_name": "Frituur",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Liam",
+            "gift_type": "Craft Project",
+            "gift_id": 8,
+            "gift_name": "Letter",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Mateo",
+            "gift_type": "Food",
+            "gift_id": 6,
+            "gift_name": "Sandwich",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Mateo",
+            "gift_type": "Food",
+            "gift_id": 10,
+            "gift_name": "Frituur",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Mateo",
+            "gift_type": "Craft Project",
+            "gift_id": 11,
+            "gift_name": "Drawing",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Maya",
+            "gift_type": "Craft Project",
+            "gift_id": 9,
+            "gift_name": "Knitted Item",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Maya",
+            "gift_type": "Trinket",
+            "gift_id": 2,
+            "gift_name": "Pangea Mug",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Minji",
+            "gift_type": "Trinket",
+            "gift_id": 1,
+            "gift_name": "Flowers",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Minji",
+            "gift_type": "Drink",
+            "gift_id": 12,
+            "gift_name": "Bubble Tea",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Mohamed",
+            "gift_type": "Trinket",
+            "gift_id": 1,
+            "gift_name": "Flowers",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Mohamed",
+            "gift_type": "Drink",
+            "gift_id": 7,
+            "gift_name": "Beer",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Mohamed",
+            "gift_type": "Drink",
+            "gift_id": 12,
+            "gift_name": "Bubble Tea",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Noor",
+            "gift_type": "Food",
+            "gift_id": 4,
+            "gift_name": "Chocolates",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Noor",
+            "gift_type": "Trinket",
+            "gift_id": 2,
+            "gift_name": "Pangea Mug",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Omar",
+            "gift_type": "Food",
+            "gift_id": 6,
+            "gift_name": "Sandwich",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Omar",
+            "gift_type": "Trinket",
+            "gift_id": 3,
+            "gift_name": "Book",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Omar",
+            "gift_type": "Craft Project",
+            "gift_id": 11,
+            "gift_name": "Drawing",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Peter",
+            "gift_type": "Trinket",
+            "gift_id": 1,
+            "gift_name": "Flowers",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Peter",
+            "gift_type": "Drink",
+            "gift_id": 7,
+            "gift_name": "Beer",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Peter",
+            "gift_type": "Craft Project",
+            "gift_id": 8,
+            "gift_name": "Letter",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Pia",
+            "gift_type": "Food",
+            "gift_id": 6,
+            "gift_name": "Sandwich",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Pia",
+            "gift_type": "Food",
+            "gift_id": 10,
+            "gift_name": "Frituur",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Pia",
+            "gift_type": "Trinket",
+            "gift_id": 2,
+            "gift_name": "Pangea Mug",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Sari",
+            "gift_type": "Craft Project",
+            "gift_id": 9,
+            "gift_name": "Knitted Item",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Sari",
+            "gift_type": "Trinket",
+            "gift_id": 3,
+            "gift_name": "Book",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Sari",
+            "gift_type": "Craft Project",
+            "gift_id": 8,
+            "gift_name": "Letter",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Sofia",
+            "gift_type": "Craft Project",
+            "gift_id": 9,
+            "gift_name": "Knitted Item",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Sofia",
+            "gift_type": "Drink",
+            "gift_id": 7,
+            "gift_name": "Beer",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Sofia",
+            "gift_type": "Trinket",
+            "gift_id": 2,
+            "gift_name": "Pangea Mug",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Timothee",
+            "gift_type": "Food",
+            "gift_id": 4,
+            "gift_name": "Chocolates",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Timothee",
+            "gift_type": "Trinket",
+            "gift_id": 2,
+            "gift_name": "Pangea Mug",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Topher",
+            "gift_type": "Trinket",
+            "gift_id": 1,
+            "gift_name": "Flowers",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Topher",
+            "gift_type": "Food",
+            "gift_id": 10,
+            "gift_name": "Frituur",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Topher",
+            "gift_type": "Craft Project",
+            "gift_id": 8,
+            "gift_name": "Letter",
+            "total_gift_points": 4
+        },
+        {
+            "char_name": "Wangzhi",
+            "gift_type": "Food",
+            "gift_id": 6,
+            "gift_name": "Sandwich",
+            "total_gift_points": 5
+        },
+        {
+            "char_name": "Wangzhi",
+            "gift_type": "Drink",
+            "gift_id": 7,
+            "gift_name": "Beer",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Wangzhi",
+            "gift_type": "Trinket",
+            "gift_id": 2,
+            "gift_name": "Pangea Mug",
+            "total_gift_points": 2
+        },
+        {
+            "char_name": "Zara",
+            "gift_type": "Trinket",
+            "gift_id": 1,
+            "gift_name": "Flowers",
+            "total_gift_points": 6
+        },
+        {
+            "char_name": "Zara",
+            "gift_type": "Food",
+            "gift_id": 10,
+            "gift_name": "Frituur",
+            "total_gift_points": 3
+        },
+        {
+            "char_name": "Zara",
+            "gift_type": "Craft Project",
+            "gift_id": 11,
+            "gift_name": "Drawing",
+            "total_gift_points": 2
+        }
+    ]
+}

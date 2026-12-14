@@ -1,0 +1,319 @@
+{
+    "female_20_23_social_sciences": [
+        {
+            "name": "Noor",
+            "age": 22,
+            "faculty": "Social Sciences",
+            "course": "Sociology",
+            "origin": "Netherlands",
+            "religion": "Protestant",
+            "political_affiliation": "Socialist",
+            "proximity": 3
+        },
+        {
+            "name": "Sari",
+            "age": 20,
+            "faculty": "Social Sciences",
+            "course": "International Relations",
+            "origin": "Indonesia",
+            "religion": "Buddhist",
+            "political_affiliation": "Non-Political",
+            "proximity": 13
+        }
+    ],
+    "female_20_23_engineering": [
+        {
+            "name": "Maya",
+            "age": 21,
+            "faculty": "Engineering",
+            "course": "Data Science",
+            "origin": "Mexico",
+            "religion": "Agnostic",
+            "political_affiliation": "Independent",
+            "proximity": 2
+        },
+        {
+            "name": "Eda",
+            "age": 23,
+            "faculty": "Engineering",
+            "course": "Biotechnology",
+            "origin": "Turkey",
+            "religion": "Agnostic",
+            "political_affiliation": "Socialist",
+            "proximity": 6
+        },
+        {
+            "name": "Zara",
+            "age": 23,
+            "faculty": "Engineering",
+            "course": "Biotechnology",
+            "origin": "Sweden",
+            "religion": "Atheist",
+            "political_affiliation": "Liberal",
+            "proximity": 11
+        }
+    ],
+    "female_24_26_social_sciences": [
+        {
+            "name": "Chloe",
+            "age": 24,
+            "faculty": "Social Sciences",
+            "course": "Economics",
+            "origin": "UK",
+            "religion": "Christian",
+            "political_affiliation": "Independent",
+            "proximity": 6
+        },
+        {
+            "name": "Elena",
+            "age": 26,
+            "faculty": "Social Sciences",
+            "course": "Psychology",
+            "origin": "Italy",
+            "religion": "Catholic",
+            "political_affiliation": "Conservative",
+            "proximity": 7
+        },
+        {
+            "name": "Pia",
+            "age": 25,
+            "faculty": "Social Sciences",
+            "course": "Anthropology",
+            "origin": "Philippines",
+            "religion": "Catholic",
+            "political_affiliation": "Conservative",
+            "proximity": 12
+        }
+    ],
+    "female_24_26_engineering": [],
+    "female_27_29_social_sciences": [
+        {
+            "name": "Amara",
+            "age": 28,
+            "faculty": "Social Sciences",
+            "course": "Anthropology",
+            "origin": "Nigeria",
+            "religion": "Muslim",
+            "political_affiliation": "Liberal",
+            "proximity": 4
+        }
+    ],
+    "female_27_29_engineering": [
+        {
+            "name": "Sofia",
+            "age": 27,
+            "faculty": "Engineering",
+            "course": "Aerospace Engineering",
+            "origin": "Spain",
+            "religion": "Agnostic",
+            "political_affiliation": "Independent",
+            "proximity": 1
+        },
+        {
+            "name": "Wangzhi",
+            "age": 27,
+            "faculty": "Engineering",
+            "course": "Machine Learning",
+            "origin": "China",
+            "religion": "Atheist",
+            "political_affiliation": "Non-Political",
+            "proximity": 15
+        }
+    ],
+    "female_30_33_social_sciences": [],
+    "female_30_33_engineering": [
+        {
+            "name": "Minji",
+            "age": 30,
+            "faculty": "Engineering",
+            "course": "Chemical Engineering",
+            "origin": "South Korea",
+            "religion": "Christian",
+            "political_affiliation": "Socialist",
+            "proximity": 14
+        }
+    ],
+    "male_20_23_social_sciences": [
+        {
+            "name": "Liam",
+            "age": 23,
+            "faculty": "Social Sciences",
+            "course": "Political Science",
+            "origin": "Canada",
+            "religion": "Protestant",
+            "political_affiliation": "Conservative",
+            "proximity": 3
+        },
+        {
+            "name": "Omar",
+            "age": 20,
+            "faculty": "Social Sciences",
+            "course": "International Relations",
+            "origin": "Morocco",
+            "religion": "Muslim",
+            "political_affiliation": "Liberal",
+            "proximity": 9
+        },
+        {
+            "name": "Kenji",
+            "age": 21,
+            "faculty": "Social Sciences",
+            "course": "Economics",
+            "origin": "Japan",
+            "religion": "Buddhist",
+            "political_affiliation": "Non-Political",
+            "proximity": 12
+        }
+    ],
+    "male_20_23_engineering": [
+        {
+            "name": "Mohamed",
+            "age": 21,
+            "faculty": "Engineering",
+            "course": "Electrical Engineering",
+            "origin": "Egypt",
+            "religion": "Muslim",
+            "political_affiliation": "Conservative",
+            "proximity": 5
+        },
+        {
+            "name": "Mateo",
+            "age": 22,
+            "faculty": "Engineering",
+            "course": "Civil Engineering",
+            "origin": "Brazil",
+            "religion": "Catholic",
+            "political_affiliation": "Independent",
+            "proximity": 8
+        }
+    ],
+    "male_24_26_social_sciences": [],
+    "male_24_26_engineering": [
+        {
+            "name": "Arjun",
+            "age": 24,
+            "faculty": "Engineering",
+            "course": "Software Engineering",
+            "origin": "India",
+            "religion": "Hindu",
+            "political_affiliation": "Socialist",
+            "proximity": 4
+        }
+    ],
+    "male_27_29_social_sciences": [
+        {
+            "name": "Peter",
+            "age": 27,
+            "faculty": "Social Sciences",
+            "course": "Psychology",
+            "origin": "Belgium",
+            "religion": "Protestant",
+            "political_affiliation": "Conservative",
+            "proximity": 1
+        },
+        {
+            "name": "Timothee",
+            "age": 29,
+            "faculty": "Social Sciences",
+            "course": "Sociology",
+            "origin": "France",
+            "religion": "Atheist",
+            "political_affiliation": "Liberal",
+            "proximity": 2
+        }
+    ],
+    "male_27_29_engineering": [
+        {
+            "name": "Kojo",
+            "age": 28,
+            "faculty": "Engineering",
+            "course": "Mechanical Engineering",
+            "origin": "Ethiopia",
+            "religion": "Agnostic",
+            "political_affiliation": "Non-Political",
+            "proximity": 1
+        },
+        {
+            "name": "Jonathan",
+            "age": 28,
+            "faculty": "Engineering",
+            "course": "Electrical Engineering",
+            "origin": "Germany",
+            "religion": "Atheist",
+            "political_affiliation": "Independent",
+            "proximity": 11
+        }
+    ],
+    "male_30_33_social_sciences": [
+        {
+            "name": "Topher",
+            "age": 33,
+            "faculty": "Social Sciences",
+            "course": "Political Science",
+            "origin": "US",
+            "religion": "Christian",
+            "political_affiliation": "Conservative",
+            "proximity": 3
+        }
+    ],
+    "male_30_33_engineering": [
+        {
+            "name": "Andy",
+            "age": 30,
+            "faculty": "Engineering",
+            "course": "Data Science",
+            "origin": "Vietnam",
+            "religion": "Agnostic",
+            "political_affiliation": "Non-Political",
+            "proximity": 7
+        }
+    ],
+    "agnostic": [
+        {
+            "religion": "Agnostic",
+            "COUNT(*)": 5
+        }
+    ],
+    "atheist": [
+        {
+            "religion": "Atheist",
+            "COUNT(*)": 4
+        }
+    ],
+    "buddhist": [
+        {
+            "religion": "Buddhist",
+            "COUNT(*)": 2
+        }
+    ],
+    "catholic": [
+        {
+            "religion": "Catholic",
+            "COUNT(*)": 3
+        }
+    ],
+    "christian": [
+        {
+            "religion": "Christian",
+            "COUNT(*)": 3
+        }
+    ],
+    "hindu": [
+        {
+            "religion": "Hindu",
+            "COUNT(*)": 1
+        }
+    ],
+    "muslim": [
+        {
+            "religion": "Muslim",
+            "COUNT(*)": 3
+        }
+    ],
+    "protestant": [
+        {
+            "religion": "Protestant",
+            "COUNT(*)": 3
+        }
+    ]
+}

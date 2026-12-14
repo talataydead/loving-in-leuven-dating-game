@@ -1,0 +1,100 @@
+{
+    "gift_matches": [
+        {
+            "name": "Peter",
+            "best_gift": "Flowers"
+        },
+        {
+            "name": "Jonathan",
+            "best_gift": "Chocolates"
+        },
+        {
+            "name": "Pia",
+            "best_gift": "Sandwich"
+        },
+        {
+            "name": "Andy",
+            "best_gift": "Knitted Item"
+        },
+        {
+            "name": "Topher",
+            "best_gift": "Flowers"
+        },
+        {
+            "name": "Eda",
+            "best_gift": "Chocolates"
+        },
+        {
+            "name": "Wangzhi",
+            "best_gift": "Sandwich"
+        },
+        {
+            "name": "Kojo",
+            "best_gift": "Knitted Item"
+        },
+        {
+            "name": "Mohamed",
+            "best_gift": "Flowers"
+        },
+        {
+            "name": "Timothee",
+            "best_gift": "Chocolates"
+        },
+        {
+            "name": "Mateo",
+            "best_gift": "Sandwich"
+        },
+        {
+            "name": "Arjun",
+            "best_gift": "Knitted Item"
+        },
+        {
+            "name": "Kenji",
+            "best_gift": "Flowers"
+        },
+        {
+            "name": "Liam",
+            "best_gift": "Chocolates"
+        },
+        {
+            "name": "Omar",
+            "best_gift": "Sandwich"
+        },
+        {
+            "name": "Sofia",
+            "best_gift": "Knitted Item"
+        },
+        {
+            "name": "Minji",
+            "best_gift": "Flowers"
+        },
+        {
+            "name": "Amara",
+            "best_gift": "Chocolates"
+        },
+        {
+            "name": "Elena",
+            "best_gift": "Sandwich"
+        },
+        {
+            "name": "Maya",
+            "best_gift": "Knitted Item"
+        },
+        {
+            "name": "Zara",
+            "best_gift": "Flowers"
+        },
+        {
+            "name": "Noor",
+            "best_gift": "Chocolates"
+        },
+        {
+            "name": "Chloe",
+            "best_gift": "Sandwich"
+        },
+        {
+            "name": "Sari",
+            "best_gift": "Knitted Item"
+        }
+    ]
+}

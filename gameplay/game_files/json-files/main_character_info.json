@@ -1,0 +1,32 @@
+{
+    "katherina": [
+        {
+            "character_id": 1,
+            "name": "Katherina",
+            "character_type": "Playable",
+            "gender": "Female",
+            "age": 28,
+            "origin": "Belgium",
+            "faculty": "Social Sciences",
+            "course": "Anthropology",
+            "political_affiliation": "Liberal",
+            "proximity": null,
+            "religion": "Catholic"
+        }
+    ],
+    "zain": [
+        {
+            "character_id": 2,
+            "name": "Zain",
+            "character_type": "Playable",
+            "gender": "Male",
+            "age": 26,
+            "origin": "Abu Dhabi",
+            "faculty": "Engineering",
+            "course": "Material Engineering",
+            "political_affiliation": "Socialist",
+            "proximity": null,
+            "religion": "Muslim"
+        }
+    ]
+}

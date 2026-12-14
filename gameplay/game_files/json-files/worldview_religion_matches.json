@@ -1,0 +1,50 @@
+{
+    "agnostic": [
+        {
+            "religion": "Agnostic",
+            "COUNT(*)": 5
+        }
+    ],
+    "atheist": [
+        {
+            "religion": "Atheist",
+            "COUNT(*)": 4
+        }
+    ],
+    "buddhist": [
+        {
+            "religion": "Buddhist",
+            "COUNT(*)": 2
+        }
+    ],
+    "catholic": [
+        {
+            "religion": "Catholic",
+            "COUNT(*)": 3
+        }
+    ],
+    "christian": [
+        {
+            "religion": "Christian",
+            "COUNT(*)": 3
+        }
+    ],
+    "hindu": [
+        {
+            "religion": "Hindu",
+            "COUNT(*)": 1
+        }
+    ],
+    "muslim": [
+        {
+            "religion": "Muslim",
+            "COUNT(*)": 3
+        }
+    ],
+    "protestant": [
+        {
+            "religion": "Protestant",
+            "COUNT(*)": 3
+        }
+    ]
+}

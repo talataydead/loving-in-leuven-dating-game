@@ -1,0 +1,32 @@
+{
+    "conservative": [
+        {
+            "political_affiliation": "Conservative",
+            "COUNT(*)": 6
+        }
+    ],
+    "liberal": [
+        {
+            "political_affiliation": "Liberal",
+            "COUNT(*)": 4
+        }
+    ],
+    "independent": [
+        {
+            "political_affiliation": "Independent",
+            "COUNT(*)": 5
+        }
+    ],
+    "non-political": [
+        {
+            "political_affiliation": "Non-Political",
+            "COUNT(*)": 5
+        }
+    ],
+    "socialist": [
+        {
+            "political_affiliation": "Socialist",
+            "COUNT(*)": 4
+        }
+    ]
+}

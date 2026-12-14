@@ -1,0 +1,29 @@
+{
+    "location_matches": [
+        {
+            "date_idea_id": 1,
+            "name": "Walk",
+            "date_idea_AP": 3
+        },
+        {
+            "date_idea_id": 2,
+            "name": "Study Date",
+            "date_idea_AP": 2
+        },
+        {
+            "date_idea_id": 3,
+            "name": "Restaurant Date",
+            "date_idea_AP": 1
+        },
+        {
+            "date_idea_id": 4,
+            "name": "Coffee Chat",
+            "date_idea_AP": 2
+        },
+        {
+            "date_idea_id": 5,
+            "name": "Bar Hopping",
+            "date_idea_AP": 1
+        }
+    ]
+}
