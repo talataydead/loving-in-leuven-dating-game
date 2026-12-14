@@ -34,4 +34,4 @@ Generative AI was used for the following aspects of our project:
 <img width="1100" height="573" alt="WhatsApp Image 2026-12-06 at 18 14 06" src="https://github.com/user-attachments/assets/bdf88d03-2b47-4205-963a-7db5a5d6097b" />
 
 ### SQL
-
+We used a where_between function
