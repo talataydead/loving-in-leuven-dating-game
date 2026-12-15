@@ -37,7 +37,7 @@ GENERATIVE AI WAS NOT USED TO CREATE ALL IMAGES USED IN THE GAME. Canva Pro and 
 ### Ren'Py
 1. On Ren'Py, we adjusted the graphic user interface to fit into our chosen background.
 2. Since our game has 2 possible playable characters, we found sample code in a Ren'Py forum and applied this to our game.
-<img width="1100" height="573" alt="WhatsApp Image 2026-12-06 at 18 14 06" src="https://github.com/user-attachments/assets/bdf88d03-2b47-4205-963a-7db5a5d6097b" />
+<img width="802" height="539" alt="WhatsApp Image 2026-12-06 at 18 14 06" src="https://github.com/user-attachments/assets/bdf88d03-2b47-4205-963a-7db5a5d6097b" />
 
 ### SQL
 A WHERE-BETWEEN type query was used to retrieve data on our NPCs (age) 
