@@ -11,7 +11,7 @@ These are all the files needed for the game. They can be downloaded in order to 
 - [Game Flow](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/gameplay/loving_in_leuven_gameflow.drawio.png): We mapped the entire user journey along with the queries that lead to each outcome here.
 - [JSON Files](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/gameplay/game_files/json-files): These are all the JSON files needed for the game
 - [Ren'Py Files](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/gameplay/game_files/renpy_files): These contain all the Ren'Py scripts used for the game
-- [insert renpy exe file here]
+- [Game ZIP Files](https://drive.google.com/drive/folders/1uJoUJIOm_RPeoh9065hgpoYfBrbi_MCO?usp=sharing): These are one-click play files, so there will be no need to download the entire project folders. (FOR MAC: Ensure you toggle security settings as the OS may block the Ren'Py file from running)
 ### Game Mechanics
 Users pick from 2 characters and, depending on preferences, get to encounter characters from the 24 in the dataset. There are some decisions that can amount to "affection points" or **APs** based on the character preferences. This means that if the user chooses something that a potential date likes, they become more likely to end up as a match depending on the attached affection points of the decision.
 ### Graphics
