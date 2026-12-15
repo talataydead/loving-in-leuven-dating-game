@@ -28,7 +28,9 @@ Generative AI was used for the following aspects of our project:
 1. Auto-populating and revising our data (character details, affection points, and join tables) to ensure that possibilities are as even as possible and avoid human error that might cause bias/lean toward certain endings.
 2. Determining how many affection points would amount to our "good ending" and "bad ending" by hypothetically running through our structured game flow to avoid human error.
 <p> 
-**NOTE:** GENERATIVE AI WAS NOT USED TO CREATE ALL IMAGES USED IN THE GAME. Canva Pro and its editing features (watercolor filter editor, picture galleries) were used for all visuals that were not sprites. Sprites were used through a free avatar generator online [picrew - makowka](https://picrew.me/en). 
+**NOTE:** 
+  
+GENERATIVE AI WAS NOT USED TO CREATE ALL IMAGES USED IN THE GAME. Canva Pro and its editing features (watercolor filter editor, picture galleries) were used for all visuals that were not sprites. Sprites were used through a free avatar generator online [picrew makowka](https://picrew.me/en)
 </p>
 
 ## Extra Adjustments Made (outside class discussions)
