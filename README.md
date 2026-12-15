@@ -4,9 +4,12 @@ This is a point-and-click dating simulator designed, planned, and crafted by Jac
 ## Project Overview
 ### Important Links
 - [Frequency Checker](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/queries/loving_in_leuven_CHECKING.ipynb): This is a notebook used to check the frequency distribution of our database to see if our game points and options were fair for all NPCs and other variables
-- 
+- [Database](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/database/sqlite-file/lovinginleuven_DB.sqlite): This is the sqlite file of our database, which we constructed ourselves. The schema codes can be found [here](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/database/schema-codes)
+- [Game Flow](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/gameplay/loving_in_leuven_gameflow.drawio.png): We mapped the entire user journey along with the queries that lead to each outcome here.
+- [JSON Files](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/gameplay/game_files/json-files): These are all the JSON files needed for the game
+- [Ren'Py Files](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/gameplay/game_files/renpy_files): These contain all the Ren'Py scripts used for the game
 ### Game Mechanics
-Users pick from 2 characters and, depending on preferences, get to encounter characters from the 24 in the dataset. There are some decisions that can amount to "affection points" or **APs** based on the character preferences. This means that if the user chooses something that a potential date likes, they become more likely to end up as a match depending on the attached affection points of the decision (1-3 points).
+Users pick from 2 characters and, depending on preferences, get to encounter characters from the 24 in the dataset. There are some decisions that can amount to "affection points" or **APs** based on the character preferences. This means that if the user chooses something that a potential date likes, they become more likely to end up as a match depending on the attached affection points of the decision.
 ### Graphics
 Multiple programs and resources were utilized for the game graphics:
 1. Backgrounds were taken from pictures found online and edited and filtered through [Canva Pro](https://www.canva.com/pro/).
@@ -21,7 +24,7 @@ To cross-check frequency distribution among the character date choices, we condu
 Our ERD consists of 4 main tables -- characters, locations, date ideas, and gifts along with 2 join tables, available_for and character_preferences. 
 ### Generative AI Use
 Generative AI was used for the following aspects of our project:
-1. Auto-populating and revising our data (character details, affection points, and join tables) to ensure that possibilities are as even as possible and avoid human error that might cause bias/lean to certain endings.
+1. Auto-populating and revising our data (character details, affection points, and join tables) to ensure that possibilities are as even as possible and avoid human error that might cause bias/lean toward certain endings.
 2. Determining how many affection points would amount to our "good ending" and "bad ending" by hypothetically running through our structured game flow to avoid human error.
 <p> 
 **NOTE:** GENERATIVE AI WAS NOT USED TO CREATE ALL IMAGES USED IN THE GAME. Canva Pro and its editing features (watercolor filter editor, picture galleries) were used for all visuals that were not sprites. Sprites were used through a free avatar generator online [picrew - makowka](https://picrew.me/en). 
