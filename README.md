@@ -5,10 +5,13 @@ This is a point-and-click dating simulator designed, planned, and crafted by Jac
 ### Important Links
 - [Frequency Checker](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/queries/loving_in_leuven_CHECKING.ipynb): This is a notebook used to check the frequency distribution of our database to see if our game points and options were fair for all NPCs and other variables
 - [Database](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/database/sqlite-file/lovinginleuven_DB.sqlite): This is the sqlite file of our database, which we constructed ourselves. The schema codes can be found [here](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/database/schema-codes)
+- [Graphics folder](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/graphics): All the graphics created for the game were uploaded here
+### Gameplay Files
+These are all the files needed for the game. They can be downloaded in order to properly run the Ren'Py exe file.
 - [Game Flow](https://github.com/talataydead/loving-in-leuven-dating-game/blob/main/gameplay/loving_in_leuven_gameflow.drawio.png): We mapped the entire user journey along with the queries that lead to each outcome here.
 - [JSON Files](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/gameplay/game_files/json-files): These are all the JSON files needed for the game
 - [Ren'Py Files](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/gameplay/game_files/renpy_files): These contain all the Ren'Py scripts used for the game
-- [Graphics folder](https://github.com/talataydead/loving-in-leuven-dating-game/tree/main/graphics): All the graphics created for the game were uploaded here
+- [insert renpy exe file here]
 ### Game Mechanics
 Users pick from 2 characters and, depending on preferences, get to encounter characters from the 24 in the dataset. There are some decisions that can amount to "affection points" or **APs** based on the character preferences. This means that if the user chooses something that a potential date likes, they become more likely to end up as a match depending on the attached affection points of the decision.
 ### Graphics
