@@ -47,3 +47,10 @@ A WHERE-BETWEEN type query was used to retrieve data on our NPCs (age)
 <img width="802" height="539" alt="where-between1" src="https://github.com/user-attachments/assets/51cbe87e-ed4d-4b42-816e-d00ef721d9b5" />
 <img width="797" height="419" alt="where-between2" src="https://github.com/user-attachments/assets/1fd4dc1a-8fc0-4f4d-9d52-02a01ba6ecf1" />
 
+### Minor Bugs
+<img width="1278" height="700" alt="Screenshot 2026-12-15 at 3 09 31 AM" src="https://github.com/user-attachments/assets/a068647c-bcf4-41b4-b64e-fe83f20150c5" />
+1. On scene 3, there is a chance that users will be left with just 1 choice. This means they will be prompted to choose their only match the second time before going to a location.
+<img width="1278" height="703" alt="Screenshot 2026-12-15 at 3 08 51 AM" src="https://github.com/user-attachments/assets/57611864-8ede-4a1d-a179-78f5b2e97bcc" />
+2. On scene 4, there may occasionally be an error after choosing a location. If this happens, try clicking "Back" on the bottom option bar of the game and choosing another location.
+
+
