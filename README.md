@@ -40,7 +40,7 @@ Generative AI was used for the following aspects of our project:
 GENERATIVE AI WAS NOT USED TO CREATE ALL IMAGES USED IN THE GAME. Canva Pro and its editing features (watercolor filter editor, picture galleries) were used for all visuals that were not sprites. Sprites were used through a free avatar generator online [picrew makowka](https://picrew.me/en)
 </p>
 
-## Extra Adjustments Made (outside class discussions)
+## Tools & code used outside of ISI lesson plan
 ### Ren'Py
 1. On Ren'Py, we adjusted the graphic user interface to fit into our chosen background.
 2. Since our game has 2 possible playable characters, we found sample code in a Ren'Py forum and applied this to our game.
